@@ -26,12 +26,12 @@ Currently, the following use cases are available -
     * [Response Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/createTransactionRequest/CreateTransactionRequestResponse.kt)
     
 * [Fetch Transaction Requests](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactionRequests/FetchTransactionRequestsUseCase.kt) - Fetch transaction requests made by an account.
-    * [Request Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactionRequests/FetchTransactionRequeststRequest.kt)
-    * [Response Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactionRequests/FetchTransactionRequeststResponse.kt)
+    * [Request Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactionRequests/FetchTransactionRequestsRequest.kt)
+    * [Response Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactionRequests/FetchTransactionRequestsResponse.kt)
     
 * [Fetch Transactions](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactions/FetchTransactionsUseCase.kt) - Fetch all the transactions.
-    * [Request Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactions/FetchTransactionstRequest.kt)
-    * [Response Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactions/FetchTransactionstResponse.kt)
+    * [Request Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactions/FetchTransactionsRequest.kt)
+    * [Response Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactions/FetchTransactionsResponse.kt)
 
 * [Fetch Transaction by Id](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactionById/FetchTransactionByIdUseCase.kt) - Fetch a particular transaction.
     * [Request Values](https://github.com/openMF/open-banking-app/blob/master/common/src/commonMain/kotlin/org/mifos/openbanking/domain/usecase/fetchTransactionById/FetchTransactionByIdRequest.kt)
